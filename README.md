@@ -1,17 +1,13 @@
 <div align="center">
   <img src="assets/courtyard.svg" width="960" alt="LECODER2FOU — The Code Courtyard, framed by a Moroccan arch with shifting zellige tiles and drifting leaves">
-  <br>
-  <a href="https://lecoder2fou.github.io/LECODER2FOU/"><img src="https://img.shields.io/badge/Enter_the_interactive_courtyard-%E2%86%97-14675C?style=for-the-badge&amp;labelColor=18264E" alt="Enter the interactive courtyard"></a>
-  <p><sub>Move your cursor through the courtyard to stir the leaves.</sub></p>
 </div>
 
 ## About Me
 
 <!-- ABOUT:START — Edit the bullets below. -->
 
-- 🎓 Cornell University · Computer Science
-- 🛠️ Working on: **TODO** — add your current project or favorite problem.
-- 🌱 Learning: **TODO** — add a topic you’re exploring.
+- Cornell University · Computer Science
+- My public projects include twin-pair benchmarks for B2B sales tasks and a neural network library built from scratch with NumPy.
 
 <!-- ABOUT:END -->
 
@@ -19,10 +15,10 @@
 
 ## Pinned Projects & Problems
 
-<!-- PINS:START — Add or remove one line per pin. Copy a card for a repo, or add a Markdown link for a non-repo problem. -->
+<!-- PINS:START — Add or remove one Markdown link and description per pin. -->
 
-[![revenue-bench-twin](https://github-readme-stats-fast.vercel.app/api/pin/?username=LECODER2FOU&repo=revenue-bench-twin&bg_color=18264E&title_color=F6C769&text_color=F8E7C9&icon_color=69D1AE&border_color=97694F)](https://github.com/LECODER2FOU/revenue-bench-twin)
-[![InsolentNet](https://github-readme-stats-fast.vercel.app/api/pin/?username=LECODER2FOU&repo=InsolentNet&bg_color=18264E&title_color=F6C769&text_color=F8E7C9&icon_color=69D1AE&border_color=97694F)](https://github.com/LECODER2FOU/InsolentNet)
+- [revenue-bench-twin](https://github.com/LECODER2FOU/revenue-bench-twin) — Twin-pair B2B sales tasks built on RevenueBench, with a custom shell agent and early run results.
+- [InsolentNet](https://github.com/LECODER2FOU/InsolentNet) — A NumPy neural network library built from scratch, with automatic differentiation and an MNIST training example.
 
 <!-- PINS:END -->
 
