@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+  <title id="title">LECODER2FOU — The Code Courtyard</title>
+  <desc id="desc">A saffron horseshoe arch in a blue zellige mosaic. Olive leaves drift across the courtyard.</desc>
+  <style>
+    @keyframes glaze {
+      0%, 100% { fill: #304485; }
+      35% { fill: #237466; }
+      68% { fill: #a05a50; }
+    }
+    @keyframes fall {
+      from { transform: translate(0, -60px) rotate(-20deg); opacity: 0; }
+      10%, 85% { opacity: .9; }
+      to { transform: translate(110px, 365px) rotate(160deg); opacity: 0; }
+    }
+    @keyframes type {
+      0%, 8% { width: 0; }
+      42%, 90% { width: 420px; }
+    }
+    .glaze { animation: glaze 22s ease-in-out infinite; }
+    .drift { animation: fall 14s linear infinite; }
+    .reveal { animation: type 12s steps(26, end) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .glaze, .drift, .reveal { animation: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="zellige" width="72" height="72" patternUnits="userSpaceOnUse">
+      <rect width="72" height="72" fill="#192851"/>
+      <path class="glaze" fill="#304485" stroke="#d8a56d" stroke-width="1" d="M36 5 45 20 62 20 62 36 67 36 62 44 62 52 45 52 36 67 27 52 10 52 10 44 5 36 10 28 10 20 27 20Z"/>
+      <path fill="#18675e" stroke="#d8a56d" stroke-width=".6" d="M36 23 49 36 36 49 23 36Z"/>
+      <path fill="#cc8263" d="M0 0 8 0 0 8ZM72 0V8L64 0ZM0 72V64L8 72ZM72 72H64L72 64Z"/>
+      <circle cx="36" cy="36" r="3.5" fill="#f2c276"/>
+    </pattern>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#263a71"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="1" y2="1">
+      <stop stop-color="#f7d791"/>
+      <stop offset="1" stop-color="#bd7258"/>
+    </linearGradient>
+    <radialGradient id="vignette">
+      <stop offset=".35" stop-color="#0d1527" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d1527" stop-opacity=".7"/>
+    </radialGradient>
+    <clipPath id="edge"><rect width="960" height="340" rx="22"/></clipPath>
+    <clipPath id="typing"><rect class="reveal" x="280" y="225" width="420" height="30"/></clipPath>
+    <g id="leaf">
+      <path d="M-11 2Q-1-12 13-2 1 9-11 2Z" fill="currentColor"/>
+      <path d="M-10 2 9-2" fill="none" stroke="#18264e" stroke-opacity=".55"/>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="960" height="340" fill="url(#zellige)"/>
+    <rect width="960" height="340" fill="url(#vignette)"/>
+    <rect x="10" y="10" width="940" height="320" rx="15" fill="none" stroke="#e9b879" stroke-opacity=".65"/>
+    <path d="M236 340V222h22c-35-32-40-73-11-107 31-37 122-51 233-93 111 42 202 56 233 93 29 34 24 75-11 107h22v118Z" fill="#142343" stroke="url(#brass)" stroke-width="4"/>
+    <path d="M250 340V236h46c-50-34-63-76-35-109 30-35 118-48 219-89 101 41 189 54 219 89 28 33 15 75-35 109h46v104Z" fill="url(#night)" stroke="#dfa872" stroke-width="1.3"/>
+    <g fill="#f6c769" opacity=".75">
+      <path d="M480 81l4 7 8 4-8 4-4 7-4-7-8-4 8-4Z"/>
+      <path d="M316 278l3 5 6 3-6 3-3 5-3-5-6-3 6-3Z"/>
+      <path d="M644 278l3 5 6 3-6 3-3 5-3-5-6-3 6-3Z"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="480" y="132" fill="#f6c769" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="6">THE CODE COURTYARD</text>
+      <text x="480" y="198" fill="#fff0d2" font-family="Georgia, serif" font-size="55" letter-spacing="1">LECODER2FOU</text>
+      <text x="480" y="246" fill="#8ee0bb" font-family="monospace" font-size="17" letter-spacing="1" clip-path="url(#typing)">CORNELL / COMPUTER SCIENCE</text>
+    </g>
+    <path d="M343 286h274" stroke="#d8a56d" stroke-opacity=".5"/>
+    <g color="#e9a36c" transform="translate(48 12)"><g class="drift" style="animation-delay:-3s"><use href="#leaf"/></g></g>
+    <g color="#78c6a2" transform="translate(121 20)"><g class="drift" style="animation-delay:-8s;animation-duration:18s"><use href="#leaf"/></g></g>
+    <g color="#f6c769" transform="translate(179 80)"><g class="drift" style="animation-delay:-12s"><use href="#leaf"/></g></g>
+    <g color="#78c6a2" transform="translate(742 10)"><g class="drift" style="animation-delay:-6s"><use href="#leaf"/></g></g>
+    <g color="#e9a36c" transform="translate(815 60)"><g class="drift" style="animation-delay:-10s;animation-duration:16s"><use href="#leaf"/></g></g>
+    <g color="#f6c769" transform="translate(917 140)"><g class="drift" style="animation-delay:-13s;animation-duration:20s"><use href="#leaf"/></g></g>
+  </g>
+</svg>
