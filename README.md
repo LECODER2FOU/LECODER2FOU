@@ -22,8 +22,6 @@
 
 <!-- PINS:END -->
 
-[How to edit your About Me and pins →](EDITING.md)
-
 ![Decorative zellige divider](assets/zellige-band.svg)
 
 ## Workshop
