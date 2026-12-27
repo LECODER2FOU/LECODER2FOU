@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 32">
+  <defs>
+    <pattern id="border" width="48" height="24" patternUnits="userSpaceOnUse">
+      <rect width="48" height="24" fill="#18264e"/>
+      <path d="M24 1 28 7 35 8 31 12 35 16 28 17 24 23 20 17 13 16 17 12 13 8 20 7Z" fill="#14675c" stroke="#dcad77" stroke-width=".8"/>
+      <path d="M0 6 7 12 0 18 41 12 48 6 48 18 41 12" fill="#bd7258"/>
+      <path d="M24 8 28 12 24 16 20 12Z" fill="#f6c769"/>
+    </pattern>
+  </defs>
+  <rect y="4" width="960" height="24" rx="8" fill="url(#border)"/>
+  <rect x=".5" y="4.5" width="959" height="23" rx="8" fill="none" stroke="#dcad77"/>
+</svg>

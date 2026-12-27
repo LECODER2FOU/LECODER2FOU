@@ -1,0 +1,6 @@
+# Make the courtyard yours
+
+- **GitHub profile:** In [README.md](README.md), edit the bullets between `ABOUT:START` and `ABOUT:END`. Between `PINS:START` and `PINS:END`, copy or remove a card line. Replace both occurrences of the repo name (the `repo=` parameter and link destination) and update its alt text. To pin a problem without a repo, add a line such as `- [Problem title](https://example.com/problem)`.
+- **Interactive courtyard:** In [docs/profile.js](docs/profile.js), edit the `about` list and the `pins` list. Each pin has a title, URL and short description. The website and README are edited separately, so they can also show different selections.
+- **Publish the courtyard:** In the repository's [Pages settings](https://github.com/LECODER2FOU/LECODER2FOU/settings/pages), choose **Deploy from a branch**, then **main** and **/docs**. The README links to the [project site](https://lecoder2fou.github.io/LECODER2FOU/).
+- **Refresh the contribution snake:** The [Contribution snake workflow](https://github.com/LECODER2FOU/LECODER2FOU/actions/workflows/contribution-snake.yml) runs when it lands on `main` and daily thereafter. You can also run it manually from the Actions tab. The snake appears after the first successful run creates the `output` branch.

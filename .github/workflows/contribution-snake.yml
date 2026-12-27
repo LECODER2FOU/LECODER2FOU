@@ -1,0 +1,39 @@
+name: Contribution snake
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/contribution-snake.yml]
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate light and dark animations
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=%2318264e&color_dots=%23f8e7c9,%23f6c769,%23d68d69,%23418e7a,%2314675c
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%23f6c769&color_dots=%23233057,%234b5993,%2397594f,%232c9a83,%2369d1ae
+      - name: Publish animations to the output branch
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#14213f">
+    <meta name="description" content="LECODER2FOU's Moroccan-inspired profile, projects, and coding problems.">
+    <title>The Code Courtyard · LECODER2FOU</title>
+    <link rel="stylesheet" href="courtyard.css">
+    <script src="profile.js" defer></script>
+    <script src="courtyard.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="#courtyard" class="wordmark"><span aria-hidden="true">✦</span> The Code Courtyard</a>
+      <nav aria-label="Courtyard">
+        <a href="#about">About</a>
+        <a href="#pins">Pins</a>
+        <a href="https://github.com/LECODER2FOU">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section id="courtyard" class="courtyard" aria-labelledby="title">
+        <div class="tiles" aria-hidden="true"></div>
+        <svg class="arch" viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="brass" x2="1" y2="1">
+              <stop stop-color="#ffe2a0"/>
+              <stop offset=".52" stop-color="#c48764"/>
+              <stop offset="1" stop-color="#f6c769"/>
+            </linearGradient>
+            <linearGradient id="depth" x2="0" y2="1">
+              <stop stop-color="#233763"/>
+              <stop offset="1" stop-color="#14213f"/>
+            </linearGradient>
+          </defs>
+          <path d="M54 438V268h25C-1 171 86 94 192 61q76-24 108-56 32 32 108 56c106 33 193 110 113 207h25v170Z" fill="#161f39" stroke="url(#brass)" stroke-width="5"/>
+          <path d="M70 423V283h48C19 198 94 113 198 77q72-24 102-52 30 28 102 52c104 36 179 121 80 206h48v140Z" fill="url(#depth)" stroke="url(#brass)" stroke-width="1.5"/>
+        </svg>
+        <div class="intro">
+          <span class="ornament" aria-hidden="true">✧</span>
+          <p class="eyebrow">A corner of GitHub</p>
+          <h1 id="title">LECODER2FOU</h1>
+          <p class="tagline">Projects, problems, and things in progress.</p>
+          <a class="explore" href="#pins">Explore the pins <span aria-hidden="true">↓</span></a>
+        </div>
+        <canvas id="leaves" aria-hidden="true"></canvas>
+        <div class="controls" hidden>
+          <span>Move or tap to stir the leaves</span>
+          <button type="button" id="scatter">Stir leaves</button>
+          <button type="button" id="motion">Pause motion</button>
+        </div>
+      </section>
+      <section id="about" class="panel" aria-labelledby="about-heading">
+        <p class="eyebrow">01 / The person</p>
+        <h2 id="about-heading">About Me</h2>
+        <ul id="about-list"></ul>
+      </section>
+      <section id="pins" class="panel" aria-labelledby="pins-heading">
+        <p class="eyebrow">02 / The collection</p>
+        <h2 id="pins-heading">Pinned Projects &amp; Problems</h2>
+        <ul id="pins-list" class="pins"></ul>
+      </section>
+      <noscript><p class="panel">See the <a href="https://github.com/LECODER2FOU/LECODER2FOU">GitHub profile README</a> for the About Me and pins.</p></noscript>
+    </main>
+    <footer>✦ <a href="https://github.com/LECODER2FOU/LECODER2FOU/blob/main/EDITING.md">Make this courtyard yours</a> ✦</footer>
+  </body>
+</html>
